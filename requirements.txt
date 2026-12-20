@@ -1,0 +1,6 @@
+jax[cuda12]>=0.12.1
+mujoco>=4.2.0
+mujoco-mjx>=4.2.0
+brax>=0.14.2
+numpy
+pyyaml>=6.0
